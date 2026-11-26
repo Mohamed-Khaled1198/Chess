@@ -66,3 +66,32 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# JetBrains CLion
+.idea/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Additional build directories
+Debug/
+Release/
+out/
+
+# Additional CMake generated files
+CMakeUserPresets.json
+CMakeScripts/
+CTestTestfile.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
